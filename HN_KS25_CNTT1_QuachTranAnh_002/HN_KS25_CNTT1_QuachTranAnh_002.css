@@ -1,0 +1,231 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #FAF8F3;
+}
+header{
+    text-align: center;
+}
+nav{
+    background-color: black;
+    height: 65px;
+    position: fixed;
+    width: 100%;
+    z-index: 10;
+}   
+nav a{
+    font-size: 18px;
+    margin: 18px;
+    text-decoration: none;
+    color: white;
+    position: relative;
+    top: 15px;
+}
+nav a:hover{
+    box-shadow:25px white;
+    border: 1px solid red;
+    background-color: red;
+    padding: 10px;
+    border-radius: 15px;
+}
+.intro{
+    background-color: #B93838;
+    position: absolute;
+    top: 65px;
+    width: 100%;
+    height: 325px;
+}
+.intro h1{
+    color: white;
+    font-size: 48px;
+    padding: 100px;
+}
+.intro h3{
+    color: yellow;
+    margin-top: -65px;
+    font-size: 25px;
+}
+.intro a{
+    border: 1px solid black;
+    color: white;
+    text-decoration: none;
+    background-color: black;
+    padding: 18px;
+    border-radius: 10px;
+    position: relative;
+    top: 36px;
+}
+.intro a:hover{
+    background-color: white;
+    color: red;
+    text-decoration: underline;
+    transform: translateY(-15px);
+    transition: all 0..25s linear;
+}
+.main1{
+    border: 5px solid white;
+    border-left-color: red;
+    width: 85%;
+    height: 285px;
+    position: relative;
+    top: 425px;
+    background-color: white;
+    border-radius: 15px;
+    left: 135px;
+}
+.main1 h2{
+    padding: 15px;
+}
+#promise{
+    border: 1px solid #FEE2E2;
+    background-color: #FEE2E2;
+    font-weight: bold;
+    width: 465px;
+    border-radius: 5px;
+    text-align: center;
+    height: 38px;
+    margin-left: 12px;
+}
+.main1:hover{
+    transform: translateY(-12px);
+    transition: all 0.25s linear;
+    border-color: #FFCC00;
+}
+.main1 p{
+    padding: 12px;
+}
+.fullstack{
+    border: 5px solid white;
+    border-right-color: red;
+    width: 85%;
+    height: 375px;
+    position: relative;
+    top: 455px;
+    background-color: white;
+    border-radius: 15px;
+    left: 135px;
+}
+.fullstack:hover{
+      transform: translateY(-12px);
+    transition: all 0.25s linear;
+    border-color: #FFCC00;
+}
+.fullstack h2{
+    padding: 25px;
+}
+.fullstack p{
+    padding: 12px;
+    margin-top: -12px;
+}
+.fullstack table{
+    margin-left: 95px;
+    font-size: 30px;
+}
+.fullstack table td{
+    font-weight: lighter;
+}
+.fullstack table thead{
+    background-color: #FFCC00;
+    color: white;
+}
+.step{
+    font-weight: bolder;
+}
+.fullstack table tr:hover{
+    background-color: #f4e4a6;
+}
+.special{
+    background-color: rgb(198, 197, 197);
+}
+.signin{
+    border: 5px solid white;
+    border-left-color: red;
+    width: 85%;
+    height: 625px;
+    position: relative;
+    top: 485px;
+    background-color: white;
+    border-radius: 15px;
+    left: 135px;
+}
+.signin h2{
+    padding: 25px;
+}
+.signin p{
+    padding: 12px;
+    margin-top: -12px;
+}
+.signin form{
+    margin-left: 20px;
+    font-weight: 250;
+}
+textarea{
+    width: 725px;
+    height: 136px;
+    border-radius: 10px;
+}
+#name{
+    width: 725px;
+    border-radius: 5px;
+    height: 36px;
+}
+#email{
+    width: 725px;
+    border-radius: 5px;
+    height: 36px;
+}
+#phonenum{
+    width: 725px;
+    border-radius: 5px;
+    height: 36px;
+}
+button{
+    padding: 15px;
+    background-color: red;
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+    width: 175px;
+    margin-top: 18px;
+}
+button:hover{
+    transform: translateY(-12px);
+    background-color: black;
+    box-shadow: 10px;
+}
+.contact{
+     border: 5px solid white;
+    width: 85%;
+    height: 350px;
+    position: relative;
+    top: 525px;
+    background-color: white;
+    border-radius: 15px;
+    left: 135px;
+}
+.contact h2{
+    padding: 25px;
+}
+.contact p{
+    padding: 12px;
+}
+.address{
+    border: 5px solid #FEF3C7;
+    border-left-color: red;
+    background-color: #FEF3C7;
+    border-radius: 10px;
+}
+footer{
+    color: white;
+    background-color: black;
+    position: relative;
+    top: 575px;
+    text-align: center;
+    height: 135px;
+}
+.copyright{
+    margin-top: 12px;
+}
